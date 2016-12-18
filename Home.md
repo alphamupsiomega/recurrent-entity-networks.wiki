@@ -2,7 +2,7 @@ Attempting to train the net on the entire 20 tasks all together.  After preparin
 
 
 
-```> ``INFO:tensorflow:Using config: {'task': 0, 'save_summary_steps': 600, 'keep_checkpoint_max': 1, '_is_chief': True, 'save_checkpoints_secs': 600, 'evaluation_master': '', 'tf_config': gpu_options {``
+```> INFO:tensorflow:Using config: {'task': 0, 'save_summary_steps': 600, 'keep_checkpoint_max': 1, '_is_chief': True, 'save_checkpoints_secs': 600, 'evaluation_master': '', 'tf_config': gpu_options {``
   ``per_process_gpu_memory_fraction: 0.33``
 ``}``
 ``log_device_placement: true``
